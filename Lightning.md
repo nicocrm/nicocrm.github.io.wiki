@@ -1,10 +1,13 @@
 #Notes from Trailhead
 
 Enable Lightning Experience: not in dev edition until Winter 16
-Create > Tabs > Lightning Component Tabs
+
 Go to salesforce 1:   na11.salesforce.com/one/one.app
 
 Components have a namespace, default namespace is "c", but organization can have a registered namespace.
+
+* `implements="flexipage:availableForAllPageTypes"` makes it available in lightning apps
+* `implements="force:appHostable"` makes it available as a lightning component tab (go to Create > Tabs > Lightning Component Tabs)
 
 ## CSS
 
@@ -34,8 +37,9 @@ Expressions are like:
 
     {!stuff}
 
-* They can have dynamic expressions like `{!v.location == 'active' ? 'selected' : ''}`
+* They can have dynamic expressions like `{!v.location == 'active' ? 'selected' : ''}`.  This is not javascript - there is only a subset of operators available.
 * Value providers: `v` (view) and `c` (controller)
 * Inside of a component use `$A.get("... expression ...")`  for example:
+
     $A.get("$Locale.language");
 
