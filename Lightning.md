@@ -6,7 +6,8 @@ Go to salesforce 1:   na11.salesforce.com/one/one.app
 
 ##Attributes
 
-    <aura:attribute name=”sum” type=”integer”/>
+    <aura:attribute name="sum" type="integer"/>
 
     {!v.sum}   <- databinding stuff
 
+* They can't have Hyphens
