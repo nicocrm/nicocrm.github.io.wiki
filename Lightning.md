@@ -30,6 +30,7 @@ Note it's possible to have more than 1 top level component and in that case they
 * Can pass attributes when including a component inside of another component
 * There is a `body` attribute that has the components defined within the body (i.e. all the top level components, either free markup, or tags, contained within *this particular instance* of the component).  Use `component.get('v.body')` to access it in JS.
 * A "facet" is an attribute of type `Aura.Component[]`, like a sub template.
+* this can be a 2-way binding (e.g. for an input control)
 
 ## Expressions
 
